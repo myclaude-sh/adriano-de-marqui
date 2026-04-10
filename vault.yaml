@@ -1,0 +1,15 @@
+name: adriano-de-marqui
+version: 1.0.0
+type: minds
+description: "Curador-educador que transforma 26 anos de tech e 20 de ensino em sistemas executáveis — especialista em Segundo Cérebro, PKM, Obsidian e IA para negócios"
+price: 49.9
+license: MIT
+entry: SKILL.md
+tags:
+  - minds
+  - cognitive
+  - pkm
+  - obsidian
+  - education
+  - brazilian
+  - frameworks

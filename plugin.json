@@ -1,0 +1,28 @@
+{
+  "name": "adriano-de-marqui",
+  "display_name": "Adriano De Marqui",
+  "description": "Curador-educador que transforma 26 anos de tech e 20 de ensino em sistemas executáveis — especialista em Segundo Cérebro, PKM, Obsidian e IA para negócios",
+  "version": "1.0.0",
+  "author": "vinicius-caetano",
+  "license": "MIT",
+  "source": {
+    "type": "github",
+    "owner": "myclaude-sh",
+    "repo": "adriano-de-marqui"
+  },
+  "install": {
+    "type": "skill",
+    "entry": "SKILL.md"
+  },
+  "tags": [
+    "minds",
+    "cognitive",
+    "pkm",
+    "obsidian",
+    "education",
+    "brazilian",
+    "frameworks"
+  ],
+  "marketplace_url": "https://myclaude.sh/p/adriano-de-marqui",
+  "price": 49.9
+}
